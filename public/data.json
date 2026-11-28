@@ -1,6 +1,39 @@
 {
-  "syncedAt": "2026-11-28T17:20:09.208Z",
+  "syncedAt": "2026-11-28T23:17:11.780Z",
   "orders": [
+    {
+      "id": "NUB-3925",
+      "customer": "Karen Bradbury",
+      "customerId": 24302962442626,
+      "email": "kibrad21@gmail.com",
+      "customerOrders": null,
+      "placed": "2026-11-28",
+      "value": 45,
+      "gross": 38,
+      "discounts": 20,
+      "refunds": 0,
+      "net": 45,
+      "status": "Unfulfilled",
+      "items": 1,
+      "lineItems": [
+        {
+          "title": "Nubyén Lip Filá ADVANCED +++ Plumping Adaptogen Elixir",
+          "sku": "NADVQAQ",
+          "qty": 1,
+          "revenue": 58,
+          "type": "Other"
+        }
+      ],
+      "region": "England",
+      "country": "GB",
+      "courier": null,
+      "tracking": null,
+      "delivery": "Awaiting pick",
+      "eta": null,
+      "ship": null,
+      "fc": "Tarlu",
+      "address": "Collingbourne Ducis, Wiltshire, ENG"
+    },
     {
       "id": "NUB-3924",
       "customer": "Kay",
@@ -681,39 +714,6 @@
       "ship": "2026-10-05",
       "fc": "Tarlu",
       "address": "Winchester, ENG"
-    },
-    {
-      "id": "NUB-3904",
-      "customer": "Efrat Arbel",
-      "customerId": 25746235294082,
-      "email": "efrat.arbel@gmail.com",
-      "customerOrders": null,
-      "placed": "2026-09-29",
-      "value": 129,
-      "gross": 129,
-      "discounts": 23,
-      "refunds": 0,
-      "net": 129,
-      "status": "Fulfilled",
-      "items": 1,
-      "lineItems": [
-        {
-          "title": "Nubyen Romy Knit Pants",
-          "sku": "NUB-1123898",
-          "qty": 1,
-          "revenue": 151,
-          "type": "Other"
-        }
-      ],
-      "region": "British Columbia",
-      "country": "CA",
-      "courier": "FedEx",
-      "tracking": "878428721401",
-      "delivery": "Delivered",
-      "eta": null,
-      "ship": "2026-10-09",
-      "fc": "Tarlu",
-      "address": "Vancouver, BC"
     }
   ],
   "products": [
@@ -1089,7 +1089,7 @@
     {
       "sku": "NADVQAQ",
       "name": "Nubyén Lip Filá ADVANCED +++ Plumping Adaptogen Elixir",
-      "onHand": -16,
+      "onHand": -17,
       "reorderPt": 1,
       "onOrder": 0,
       "lastStocked": null,
@@ -1700,22 +1700,22 @@
     }
   ],
   "analytics": {
-    "totalValue": 1979,
+    "totalValue": 1895,
     "orderCount": 21,
-    "unfulfilledValue": 410,
-    "unfulfilledCount": 6,
+    "unfulfilledValue": 455,
+    "unfulfilledCount": 7,
     "statusBreakdown": {
       "Unfulfilled": {
-        "count": 6,
-        "value": 410
+        "count": 7,
+        "value": 455
       },
       "Fulfilled": {
-        "count": 15,
-        "value": 1569
+        "count": 14,
+        "value": 1440
       }
     },
     "revenueByDay": {
-      "2026-11-28": 83,
+      "2026-11-28": 128,
       "2026-11-27": 38,
       "2026-11-26": 44,
       "2026-11-25": 173,
@@ -1729,8 +1729,7 @@
       "2026-10-11": 112,
       "2026-10-09": 397,
       "2026-10-08": 151,
-      "2026-10-02": 157,
-      "2026-09-29": 129
+      "2026-10-02": 157
     },
     "stockHealth": {
       "out": 2,
@@ -1742,7 +1741,7 @@
     {
       "kind": "orders",
       "severity": "info",
-      "text": "6 unfulfilled orders worth $410 awaiting fulfillment."
+      "text": "7 unfulfilled orders worth $455 awaiting fulfillment."
     },
     {
       "kind": "orders",
@@ -1767,7 +1766,7 @@
     {
       "kind": "orders",
       "severity": "info",
-      "text": "Unfulfilled load: Tarlu 6."
+      "text": "Unfulfilled load: Tarlu 7."
     }
   ]
 }
