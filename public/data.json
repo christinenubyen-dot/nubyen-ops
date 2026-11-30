@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-30T03:54:44.646Z",
+  "syncedAt": "2026-11-30T14:51:22.855Z",
   "orders": [
     {
       "id": "NUB-3925",
@@ -112,7 +112,7 @@
       "discounts": 0,
       "refunds": 0,
       "net": 44,
-      "status": "Unfulfilled",
+      "status": "Fulfilled",
       "items": 1,
       "lineItems": [
         {
@@ -127,9 +127,9 @@
       "country": "US",
       "courier": null,
       "tracking": null,
-      "delivery": "Awaiting pick",
+      "delivery": "Label created",
       "eta": null,
-      "ship": null,
+      "ship": "2026-11-30",
       "fc": "Tarlu",
       "address": "Clinton twp, MI"
     },
@@ -178,7 +178,7 @@
       "discounts": 0,
       "refunds": 0,
       "net": 71,
-      "status": "Unfulfilled",
+      "status": "Fulfilled",
       "items": 2,
       "lineItems": [
         {
@@ -200,9 +200,9 @@
       "country": "US",
       "courier": null,
       "tracking": null,
-      "delivery": "Awaiting pick",
+      "delivery": "Label created",
       "eta": null,
-      "ship": null,
+      "ship": "2026-11-30",
       "fc": "Tarlu",
       "address": "Rogers, AR"
     },
@@ -218,7 +218,7 @@
       "discounts": 0,
       "refunds": 0,
       "net": 71,
-      "status": "Unfulfilled",
+      "status": "Fulfilled",
       "items": 2,
       "lineItems": [
         {
@@ -240,9 +240,9 @@
       "country": "US",
       "courier": null,
       "tracking": null,
-      "delivery": "Awaiting pick",
+      "delivery": "Label created",
       "eta": null,
-      "ship": null,
+      "ship": "2026-11-30",
       "fc": "Tarlu",
       "address": "Centerton, AR"
     },
@@ -258,7 +258,7 @@
       "discounts": 18,
       "refunds": 0,
       "net": 103,
-      "status": "Unfulfilled",
+      "status": "Fulfilled",
       "items": 1,
       "lineItems": [
         {
@@ -273,9 +273,9 @@
       "country": "FR",
       "courier": null,
       "tracking": null,
-      "delivery": "Awaiting pick",
+      "delivery": "Label created",
       "eta": null,
-      "ship": null,
+      "ship": "2026-11-30",
       "fc": "Tarlu",
       "address": "Beauvais, FR"
     },
@@ -1702,16 +1702,16 @@
   "analytics": {
     "totalValue": 1895,
     "orderCount": 21,
-    "unfulfilledValue": 455,
-    "unfulfilledCount": 7,
+    "unfulfilledValue": 166,
+    "unfulfilledCount": 3,
     "statusBreakdown": {
       "Unfulfilled": {
-        "count": 7,
-        "value": 455
+        "count": 3,
+        "value": 166
       },
       "Fulfilled": {
-        "count": 14,
-        "value": 1440
+        "count": 18,
+        "value": 1729
       }
     },
     "revenueByDay": {
@@ -1741,12 +1741,7 @@
     {
       "kind": "orders",
       "severity": "info",
-      "text": "7 unfulfilled orders worth $455 awaiting fulfillment."
-    },
-    {
-      "kind": "orders",
-      "severity": "high",
-      "text": "1 order has been unfulfilled over 7 days ($103). Prioritize these."
+      "text": "3 unfulfilled orders worth $166 awaiting fulfillment."
     },
     {
       "kind": "stock",
@@ -1766,7 +1761,7 @@
     {
       "kind": "orders",
       "severity": "info",
-      "text": "Unfulfilled load: Tarlu 7."
+      "text": "Unfulfilled load: Tarlu 3."
     }
   ]
 }
