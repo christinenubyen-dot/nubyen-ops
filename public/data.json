@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-01T05:27:22.708Z",
+  "syncedAt": "2026-12-02T01:03:16.785Z",
   "orders": [
     {
       "id": "NUB-3925",
@@ -160,7 +160,7 @@
       "country": "US",
       "courier": "EasyPost - USPS Ground Advantage",
       "tracking": "9434636208192309349991",
-      "delivery": "In transit",
+      "delivery": "Delivered",
       "eta": null,
       "ship": "2026-11-25",
       "fc": "Tarlu",
@@ -648,72 +648,6 @@
       "ship": "2026-11-12",
       "fc": "Tarlu",
       "address": "London, ENG"
-    },
-    {
-      "id": "NUB-3906",
-      "customer": "Sue",
-      "customerId": 25404478620034,
-      "email": "Constantine.sue@aol.com",
-      "customerOrders": null,
-      "placed": "2026-10-02",
-      "value": 109,
-      "gross": 109,
-      "discounts": 0,
-      "refunds": 0,
-      "net": 109,
-      "status": "Fulfilled",
-      "items": 1,
-      "lineItems": [
-        {
-          "title": "Nubyén ADVANCED Peptide Plumping ++ Collagen Plus Lip Kit | Safe, Reversible & Alternative to Lip Fillers",
-          "sku": null,
-          "qty": 1,
-          "revenue": 109,
-          "type": "Other"
-        }
-      ],
-      "region": "England",
-      "country": "GB",
-      "courier": null,
-      "tracking": null,
-      "delivery": "Label created",
-      "eta": null,
-      "ship": "2026-10-05",
-      "fc": "Tarlu",
-      "address": "Leeds, ENG"
-    },
-    {
-      "id": "NUB-3905",
-      "customer": "Julie Dalimore",
-      "customerId": 965447745595,
-      "email": "jadalimore@yahoo.co.uk",
-      "customerOrders": null,
-      "placed": "2026-10-02",
-      "value": 48,
-      "gross": 41,
-      "discounts": 7,
-      "refunds": 0,
-      "net": 48,
-      "status": "Fulfilled",
-      "items": 1,
-      "lineItems": [
-        {
-          "title": "PRE ORDER | Nubyen Lip Fila ADVANCED +++ Lip Plumping Adaptogen Elixir",
-          "sku": "NADVQAQ",
-          "qty": 1,
-          "revenue": 48,
-          "type": "Other"
-        }
-      ],
-      "region": "England",
-      "country": "GB",
-      "courier": null,
-      "tracking": null,
-      "delivery": "Label created",
-      "eta": null,
-      "ship": "2026-10-05",
-      "fc": "Tarlu",
-      "address": "Winchester, ENG"
     }
   ],
   "products": [
@@ -1700,8 +1634,8 @@
     }
   ],
   "analytics": {
-    "totalValue": 1895,
-    "orderCount": 21,
+    "totalValue": 1738,
+    "orderCount": 19,
     "unfulfilledValue": 166,
     "unfulfilledCount": 3,
     "statusBreakdown": {
@@ -1710,8 +1644,8 @@
         "value": 166
       },
       "Fulfilled": {
-        "count": 18,
-        "value": 1729
+        "count": 16,
+        "value": 1572
       }
     },
     "revenueByDay": {
@@ -1728,8 +1662,7 @@
       "2026-10-12": 45,
       "2026-10-11": 112,
       "2026-10-09": 397,
-      "2026-10-08": 151,
-      "2026-10-02": 157
+      "2026-10-08": 151
     },
     "stockHealth": {
       "out": 2,
