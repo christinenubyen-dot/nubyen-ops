@@ -891,11 +891,11 @@
   },
   {
     "date": "2026-12-02",
-    "syncedAt": "2026-12-02T01:03:16.785Z",
-    "totalValue": 1738,
-    "orderCount": 19,
-    "unfulfilledValue": 166,
-    "unfulfilledCount": 3,
+    "syncedAt": "2026-12-02T23:46:59.378Z",
+    "totalValue": 1985,
+    "orderCount": 25,
+    "unfulfilledValue": 317,
+    "unfulfilledCount": 6,
     "out": 2,
     "low": 5
   }
