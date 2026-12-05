@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T21:20:17.633Z",
+  "syncedAt": "2026-12-05T03:18:00.664Z",
   "orders": [
     {
       "id": "NUB-3931",
@@ -1885,7 +1885,7 @@
     {
       "kind": "orders",
       "severity": "high",
-      "text": "1 order has been unfulfilled over 7 days ($38). Prioritize these."
+      "text": "3 orders have been unfulfilled over 7 days ($166). Prioritize these."
     },
     {
       "kind": "stock",
