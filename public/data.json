@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T11:35:34.669Z",
+  "syncedAt": "2026-12-08T23:00:14.583Z",
   "orders": [
     {
       "id": "NUB-3931",
@@ -13,7 +13,7 @@
       "discounts": 0,
       "refunds": 0,
       "net": 40,
-      "status": "Unfulfilled",
+      "status": "Fulfilled",
       "items": 1,
       "lineItems": [
         {
@@ -26,11 +26,11 @@
       ],
       "region": "Arkansas",
       "country": "US",
-      "courier": null,
-      "tracking": null,
-      "delivery": "Awaiting pick",
+      "courier": "USPS",
+      "tracking": "9434636208192313535380",
+      "delivery": "Delivered",
       "eta": null,
-      "ship": null,
+      "ship": "2026-12-08",
       "fc": "Tarlu",
       "address": "Centerton, AR"
     },
@@ -127,7 +127,7 @@
       "country": "US",
       "courier": "EasyPost - USPS Ground Advantage",
       "tracking": "9434636208192313532860",
-      "delivery": "In transit",
+      "delivery": "Out for delivery",
       "eta": null,
       "ship": "2026-12-02",
       "fc": "Tarlu",
@@ -1742,16 +1742,16 @@
   "analytics": {
     "totalValue": 1437,
     "orderCount": 22,
-    "unfulfilledValue": 317,
-    "unfulfilledCount": 6,
+    "unfulfilledValue": 277,
+    "unfulfilledCount": 5,
     "statusBreakdown": {
-      "Unfulfilled": {
-        "count": 6,
-        "value": 317
-      },
       "Fulfilled": {
-        "count": 16,
-        "value": 1120
+        "count": 17,
+        "value": 1160
+      },
+      "Unfulfilled": {
+        "count": 5,
+        "value": 277
       }
     },
     "revenueByDay": {
@@ -1779,7 +1779,7 @@
     {
       "kind": "orders",
       "severity": "info",
-      "text": "6 unfulfilled orders worth $317 awaiting fulfillment."
+      "text": "5 unfulfilled orders worth $277 awaiting fulfillment."
     },
     {
       "kind": "orders",
@@ -1804,7 +1804,7 @@
     {
       "kind": "orders",
       "severity": "info",
-      "text": "Unfulfilled load: Tarlu 6."
+      "text": "Unfulfilled load: Tarlu 5."
     }
   ]
 }
