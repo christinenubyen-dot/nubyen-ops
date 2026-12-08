@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T10:55:43.857Z",
+  "syncedAt": "2026-12-08T00:18:14.433Z",
   "orders": [
     {
       "id": "NUB-3931",
@@ -61,7 +61,7 @@
       "country": "US",
       "courier": "EasyPost - USPS Ground Advantage",
       "tracking": "9434636208192313535380",
-      "delivery": "In transit",
+      "delivery": "Delivered",
       "eta": null,
       "ship": "2026-12-02",
       "fc": "Tarlu",
@@ -94,7 +94,7 @@
       "country": "US",
       "courier": "EasyPost - USPS Ground Advantage",
       "tracking": "9434636208192313534024",
-      "delivery": "In transit",
+      "delivery": "Delivered",
       "eta": null,
       "ship": "2026-12-02",
       "fc": "Tarlu",
@@ -754,105 +754,6 @@
       "ship": "2026-10-12",
       "fc": "Tarlu",
       "address": "Richmond, ENG"
-    },
-    {
-      "id": "NUB-3909",
-      "customer": "Vicki Baker",
-      "customerId": 5625203785787,
-      "email": "vickibaker@shaw.ca",
-      "customerOrders": null,
-      "placed": "2026-10-09",
-      "value": 397,
-      "gross": 397,
-      "discounts": 70,
-      "refunds": 0,
-      "net": 397,
-      "status": "Fulfilled",
-      "items": 1,
-      "lineItems": [
-        {
-          "title": "Nubyén EXTREME Plumping & Rejuvenating Transformation Kit | Safe, Reversible & Alternative to Lip Fillers",
-          "sku": null,
-          "qty": 1,
-          "revenue": 468,
-          "type": "Other"
-        }
-      ],
-      "region": "Alberta",
-      "country": "CA",
-      "courier": null,
-      "tracking": null,
-      "delivery": "Label created",
-      "eta": null,
-      "ship": "2026-10-14",
-      "fc": "Tarlu",
-      "address": "Calgary, AB"
-    },
-    {
-      "id": "NUB-3908",
-      "customer": "Sara Taylor",
-      "customerId": 23458743026050,
-      "email": "saraltaylor@aol.com",
-      "customerOrders": null,
-      "placed": "2026-10-08",
-      "value": 42,
-      "gross": 38,
-      "discounts": 0,
-      "refunds": 0,
-      "net": 42,
-      "status": "Fulfilled",
-      "items": 1,
-      "lineItems": [
-        {
-          "title": "Nubyen Plumping  Lip Filá Tinted Prosperity Balm | Safe, Reversible & Alternative to Lip Fillers",
-          "sku": "NLIPA4",
-          "qty": 1,
-          "revenue": 38,
-          "type": "Other"
-        }
-      ],
-      "region": "England",
-      "country": "GB",
-      "courier": null,
-      "tracking": null,
-      "delivery": "Label created",
-      "eta": null,
-      "ship": "2026-10-20",
-      "fc": "Tarlu",
-      "address": "London, ENG"
-    },
-    {
-      "id": "NUB-3907",
-      "customer": "Sara Taylor",
-      "customerId": 23458743026050,
-      "email": "saraltaylor@aol.com",
-      "customerOrders": null,
-      "placed": "2026-10-08",
-      "value": 109,
-      "gross": 109,
-      "discounts": 0,
-      "refunds": 0,
-      "net": 109,
-      "status": "Fulfilled",
-      "items": 1,
-      "lineItems": [
-        {
-          "title": "Nubyén ADVANCED Peptide Plumping ++ Collagen Plus Lip Kit | Safe, Reversible & Alternative to Lip Fillers",
-          "sku": null,
-          "qty": 1,
-          "revenue": 109,
-          "type": "Other"
-        }
-      ],
-      "region": "England",
-      "country": "GB",
-      "courier": null,
-      "tracking": null,
-      "delivery": "Label created",
-      "eta": null,
-      "ship": "2026-11-12",
-      "fc": "Tarlu",
-      "address": "London, ENG"
     }
   ],
   "products": [
@@ -1839,8 +1740,8 @@
     }
   ],
   "analytics": {
-    "totalValue": 1985,
-    "orderCount": 25,
+    "totalValue": 1437,
+    "orderCount": 22,
     "unfulfilledValue": 317,
     "unfulfilledCount": 6,
     "statusBreakdown": {
@@ -1849,8 +1750,8 @@
         "value": 317
       },
       "Fulfilled": {
-        "count": 19,
-        "value": 1668
+        "count": 16,
+        "value": 1120
       }
     },
     "revenueByDay": {
@@ -1866,9 +1767,7 @@
       "2026-10-16": 86,
       "2026-10-13": 241,
       "2026-10-12": 45,
-      "2026-10-11": 112,
-      "2026-10-09": 397,
-      "2026-10-08": 151
+      "2026-10-11": 112
     },
     "stockHealth": {
       "out": 2,
