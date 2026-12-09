@@ -1,6 +1,39 @@
 {
-  "syncedAt": "2026-12-09T07:36:24.330Z",
+  "syncedAt": "2026-12-09T23:01:48.088Z",
   "orders": [
+    {
+      "id": "NUB-3932",
+      "customer": "Clay Wilkerson",
+      "customerId": 26112866746754,
+      "email": "bounce-o10-ptmdhe@mail.codisto.com",
+      "customerOrders": null,
+      "placed": "2026-12-09",
+      "value": 32,
+      "gross": 32,
+      "discounts": 0,
+      "refunds": 0,
+      "net": 32,
+      "status": "Unfulfilled",
+      "items": 1,
+      "lineItems": [
+        {
+          "title": "Nubyen Lip Fila Ultimate +++ Lip Plumping Adaptogen Elixir",
+          "sku": "NLIPFIL",
+          "qty": 1,
+          "revenue": 32,
+          "type": "Other"
+        }
+      ],
+      "region": "Texas",
+      "country": "US",
+      "courier": null,
+      "tracking": null,
+      "delivery": "Awaiting pick",
+      "eta": null,
+      "ship": null,
+      "fc": "Tarlu",
+      "address": "Forney, TX"
+    },
     {
       "id": "NUB-3931",
       "customer": "Tina Tate",
@@ -1174,7 +1207,7 @@
     {
       "sku": "NLIPFIL",
       "name": "Nubyén Lip Filá ULTIMATE +++ Lip Plumping Adaptogen Elixir",
-      "onHand": 2496,
+      "onHand": 2495,
       "reorderPt": 10,
       "onOrder": 0,
       "lastStocked": null,
@@ -1740,21 +1773,22 @@
     }
   ],
   "analytics": {
-    "totalValue": 1437,
-    "orderCount": 22,
-    "unfulfilledValue": 277,
-    "unfulfilledCount": 5,
+    "totalValue": 1469,
+    "orderCount": 23,
+    "unfulfilledValue": 309,
+    "unfulfilledCount": 6,
     "statusBreakdown": {
+      "Unfulfilled": {
+        "count": 6,
+        "value": 309
+      },
       "Fulfilled": {
         "count": 17,
         "value": 1160
-      },
-      "Unfulfilled": {
-        "count": 5,
-        "value": 277
       }
     },
     "revenueByDay": {
+      "2026-12-09": 32,
       "2026-12-02": 247,
       "2026-11-28": 128,
       "2026-11-27": 38,
@@ -1779,7 +1813,7 @@
     {
       "kind": "orders",
       "severity": "info",
-      "text": "5 unfulfilled orders worth $277 awaiting fulfillment."
+      "text": "6 unfulfilled orders worth $309 awaiting fulfillment."
     },
     {
       "kind": "orders",
@@ -1804,7 +1838,7 @@
     {
       "kind": "orders",
       "severity": "info",
-      "text": "Unfulfilled load: Tarlu 5."
+      "text": "Unfulfilled load: Tarlu 6."
     }
   ]
 }
