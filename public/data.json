@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T23:00:14.583Z",
+  "syncedAt": "2026-12-09T07:36:24.330Z",
   "orders": [
     {
       "id": "NUB-3931",
@@ -127,7 +127,7 @@
       "country": "US",
       "courier": "EasyPost - USPS Ground Advantage",
       "tracking": "9434636208192313532860",
-      "delivery": "Out for delivery",
+      "delivery": "Delivered",
       "eta": null,
       "ship": "2026-12-02",
       "fc": "Tarlu",
@@ -1784,7 +1784,7 @@
     {
       "kind": "orders",
       "severity": "high",
-      "text": "3 orders have been unfulfilled over 7 days ($166). Prioritize these."
+      "text": "5 orders have been unfulfilled over 7 days ($277). Prioritize these."
     },
     {
       "kind": "stock",
