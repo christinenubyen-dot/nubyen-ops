@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T23:01:48.088Z",
+  "syncedAt": "2026-12-10T12:45:23.034Z",
   "orders": [
     {
       "id": "NUB-3932",
@@ -754,39 +754,6 @@
       "ship": "2026-10-12",
       "fc": "Tarlu",
       "address": "Colchester, ENG"
-    },
-    {
-      "id": "NUB-3910",
-      "customer": "Judith Downing",
-      "customerId": 24878897889666,
-      "email": "Judithdowning@outlook.com",
-      "customerOrders": null,
-      "placed": "2026-10-11",
-      "value": 36,
-      "gross": 32,
-      "discounts": 6,
-      "refunds": 0,
-      "net": 36,
-      "status": "Fulfilled",
-      "items": 1,
-      "lineItems": [
-        {
-          "title": "NUBYÉN PLUMPING LIP FILÁ BALM",
-          "sku": "NLIPFIL",
-          "qty": 1,
-          "revenue": 38,
-          "type": "Other"
-        }
-      ],
-      "region": "England",
-      "country": "GB",
-      "courier": "Royal Mail UK Tracked 48",
-      "tracking": "FP141426555GB",
-      "delivery": "Delivered",
-      "eta": null,
-      "ship": "2026-10-12",
-      "fc": "Tarlu",
-      "address": "Richmond, ENG"
     }
   ],
   "products": [
@@ -1773,8 +1740,8 @@
     }
   ],
   "analytics": {
-    "totalValue": 1469,
-    "orderCount": 23,
+    "totalValue": 1433,
+    "orderCount": 22,
     "unfulfilledValue": 309,
     "unfulfilledCount": 6,
     "statusBreakdown": {
@@ -1783,8 +1750,8 @@
         "value": 309
       },
       "Fulfilled": {
-        "count": 17,
-        "value": 1160
+        "count": 16,
+        "value": 1124
       }
     },
     "revenueByDay": {
@@ -1801,7 +1768,7 @@
       "2026-10-16": 86,
       "2026-10-13": 241,
       "2026-10-12": 45,
-      "2026-10-11": 112
+      "2026-10-11": 76
     },
     "stockHealth": {
       "out": 2,
