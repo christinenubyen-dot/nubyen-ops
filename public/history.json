@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-09-12",
-    "syncedAt": "2026-09-12T23:40:54.261Z",
-    "totalValue": 4218,
-    "orderCount": 78,
-    "unfulfilledValue": 1834,
-    "unfulfilledCount": 26,
-    "out": 2,
-    "low": 5
-  },
-  {
     "date": "2026-09-13",
     "syncedAt": "2026-09-13T22:49:13.521Z",
     "totalValue": 4139,
@@ -896,6 +886,16 @@
     "orderCount": 22,
     "unfulfilledValue": 309,
     "unfulfilledCount": 6,
+    "out": 2,
+    "low": 5
+  },
+  {
+    "date": "2026-12-11",
+    "syncedAt": "2026-12-11T06:21:48.983Z",
+    "totalValue": 1357,
+    "orderCount": 21,
+    "unfulfilledValue": 277,
+    "unfulfilledCount": 5,
     "out": 2,
     "low": 5
   }
