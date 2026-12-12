@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-11T06:21:48.983Z",
+  "syncedAt": "2026-12-12T00:07:05.608Z",
   "orders": [
     {
       "id": "NUB-3932",
@@ -688,39 +688,6 @@
       "ship": "2026-10-28",
       "fc": "Tarlu",
       "address": "Laguna Beach, CA"
-    },
-    {
-      "id": "NUB-3912",
-      "customer": "Judith Downing",
-      "customerId": 24878897889666,
-      "email": "Judithdowning@outlook.com",
-      "customerOrders": null,
-      "placed": "2026-10-12",
-      "value": 45,
-      "gross": 41,
-      "discounts": 7,
-      "refunds": 0,
-      "net": 45,
-      "status": "Fulfilled",
-      "items": 1,
-      "lineItems": [
-        {
-          "title": "PRE ORDER | Nubyen Lip Fila ADVANCED +++ Lip Plumping Adaptogen Elixir",
-          "sku": "NADVQAQ",
-          "qty": 1,
-          "revenue": 48,
-          "type": "Other"
-        }
-      ],
-      "region": "England",
-      "country": "GB",
-      "courier": null,
-      "tracking": null,
-      "delivery": "Label created",
-      "eta": null,
-      "ship": "2026-11-12",
-      "fc": "Tarlu",
-      "address": "Richmond, ENG"
     }
   ],
   "products": [
@@ -1707,14 +1674,14 @@
     }
   ],
   "analytics": {
-    "totalValue": 1357,
-    "orderCount": 21,
+    "totalValue": 1312,
+    "orderCount": 20,
     "unfulfilledValue": 277,
     "unfulfilledCount": 5,
     "statusBreakdown": {
       "Fulfilled": {
-        "count": 16,
-        "value": 1080
+        "count": 15,
+        "value": 1035
       },
       "Unfulfilled": {
         "count": 5,
@@ -1733,8 +1700,7 @@
       "2026-11-02": 76,
       "2026-10-27": 68,
       "2026-10-16": 86,
-      "2026-10-13": 241,
-      "2026-10-12": 45
+      "2026-10-13": 241
     },
     "stockHealth": {
       "out": 2,
