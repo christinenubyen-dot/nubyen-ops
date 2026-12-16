@@ -1,6 +1,39 @@
 {
-  "syncedAt": "2026-12-15T08:13:57.429Z",
+  "syncedAt": "2026-12-16T04:04:11.420Z",
   "orders": [
+    {
+      "id": "NUB-3933",
+      "customer": "Michelle Barlow",
+      "customerId": 26136268046722,
+      "email": "michelle.b72@hotmail.co.uk",
+      "customerOrders": null,
+      "placed": "2026-12-15",
+      "value": 58,
+      "gross": 58,
+      "discounts": 10,
+      "refunds": 0,
+      "net": 58,
+      "status": "Unfulfilled",
+      "items": 1,
+      "lineItems": [
+        {
+          "title": "Nubyén Lip Filá ELITÉ +++ Plumping Adaptogen Elixir (Refillable)",
+          "sku": null,
+          "qty": 1,
+          "revenue": 68,
+          "type": "Other"
+        }
+      ],
+      "region": "England",
+      "country": "GB",
+      "courier": null,
+      "tracking": null,
+      "delivery": "Awaiting pick",
+      "eta": null,
+      "ship": null,
+      "fc": "Tarlu",
+      "address": "Bury, ENG"
+    },
     {
       "id": "NUB-3932",
       "customer": "Clay Wilkerson",
@@ -28,7 +61,7 @@
       "country": "US",
       "courier": "EasyPost - USPS Ground Advantage",
       "tracking": "9400136208192321062975",
-      "delivery": "In transit",
+      "delivery": "Delivered",
       "eta": null,
       "ship": "2026-12-10",
       "fc": "Tarlu",
@@ -615,39 +648,6 @@
       "ship": "2026-11-03",
       "fc": "Tarlu",
       "address": "Hull, ENG"
-    },
-    {
-      "id": "NUB-3914",
-      "customer": "Angie",
-      "customerId": 25504698499458,
-      "email": "medwick@icloud.com",
-      "customerOrders": null,
-      "placed": "2026-10-16",
-      "value": 86,
-      "gross": 86,
-      "discounts": 15,
-      "refunds": 0,
-      "net": 86,
-      "status": "Fulfilled",
-      "items": 1,
-      "lineItems": [
-        {
-          "title": "Nubyén Plumping Peptide Lip Kit (Clear) | Safe, Reversible & Alternative to Lip Fillers",
-          "sku": "Trio1",
-          "qty": 1,
-          "revenue": 101,
-          "type": "Other"
-        }
-      ],
-      "region": "Missouri",
-      "country": "US",
-      "courier": null,
-      "tracking": null,
-      "delivery": "Label created",
-      "eta": null,
-      "ship": "2026-10-20",
-      "fc": "Tarlu",
-      "address": "Cuba, MO"
     }
   ],
   "products": [
@@ -1120,15 +1120,6 @@
       "supplier": "Tarlu"
     },
     {
-      "sku": "nubyen-abundance-visor",
-      "name": "Nubyén Motivate & Go Visor",
-      "onHand": 2000,
-      "reorderPt": 10,
-      "onOrder": 0,
-      "lastStocked": null,
-      "supplier": "Tarlu"
-    },
-    {
       "sku": "nubyen-higher-dominion-capsule-sculpt-legging-copy",
       "name": "Nubyen Higher Dominion Capsule Sculpt Legging (Copy)",
       "onHand": 10000,
@@ -1150,6 +1141,15 @@
       "sku": "nubyen-mindful-halter-neck-top",
       "name": "Nubyen Mindful Halter Neck Top",
       "onHand": 3998,
+      "reorderPt": 10,
+      "onOrder": 0,
+      "lastStocked": null,
+      "supplier": "Tarlu"
+    },
+    {
+      "sku": "nubyen-lip-fila-elite-plumping-adaptogen-elixir-refillable",
+      "name": "Nubyén Lip Filá ELITÉ +++ Plumping Adaptogen Elixir (Refillable)",
+      "onHand": 999,
       "reorderPt": 10,
       "onOrder": 0,
       "lastStocked": null,
@@ -1372,6 +1372,15 @@
       "supplier": "Tarlu"
     },
     {
+      "sku": "nubyen-abundance-visor",
+      "name": "Nubyén Motivate & Go Visor",
+      "onHand": 2000,
+      "reorderPt": 10,
+      "onOrder": 0,
+      "lastStocked": null,
+      "supplier": "Tarlu"
+    },
+    {
       "sku": "NKPOW1",
       "name": "Nubyén POWERFUL Plumping Peptide +++ (Color) Lip Kit | ADAPTOGEN | Safe, Reversible & Alternative to Lip Fillers",
       "onHand": 999,
@@ -1411,15 +1420,6 @@
       "sku": "NKINT",
       "name": "Nubyén Peptide Plumping INTENSITY +++ Silk Lip Kit | Safe, Reversible & Alternative to Lip Fillers",
       "onHand": 2483,
-      "reorderPt": 10,
-      "onOrder": 0,
-      "lastStocked": null,
-      "supplier": "Tarlu"
-    },
-    {
-      "sku": "nubyen-soho-2-0-fold-over-capri-legging",
-      "name": "Nubyen Soho 2.0 Fold Over Capri Legging",
-      "onHand": 10000,
       "reorderPt": 10,
       "onOrder": 0,
       "lastStocked": null,
@@ -1631,24 +1631,34 @@
       "onOrder": 0,
       "lastStocked": null,
       "supplier": "Tarlu"
+    },
+    {
+      "sku": "nubyen-soho-2-0-fold-over-capri-legging",
+      "name": "Nubyen Soho 2.0 Fold Over Capri Legging",
+      "onHand": 10000,
+      "reorderPt": 10,
+      "onOrder": 0,
+      "lastStocked": null,
+      "supplier": "Tarlu"
     }
   ],
   "analytics": {
-    "totalValue": 1071,
+    "totalValue": 1043,
     "orderCount": 19,
-    "unfulfilledValue": 277,
-    "unfulfilledCount": 5,
+    "unfulfilledValue": 335,
+    "unfulfilledCount": 6,
     "statusBreakdown": {
-      "Fulfilled": {
-        "count": 14,
-        "value": 794
-      },
       "Unfulfilled": {
-        "count": 5,
-        "value": 277
+        "count": 6,
+        "value": 335
+      },
+      "Fulfilled": {
+        "count": 13,
+        "value": 708
       }
     },
     "revenueByDay": {
+      "2026-12-15": 58,
       "2026-12-09": 32,
       "2026-12-02": 247,
       "2026-11-28": 128,
@@ -1658,20 +1668,19 @@
       "2026-11-12": 103,
       "2026-11-10": 76,
       "2026-11-02": 76,
-      "2026-10-27": 68,
-      "2026-10-16": 86
+      "2026-10-27": 68
     },
     "stockHealth": {
       "out": 2,
       "low": 5,
-      "total": 109
+      "total": 110
     }
   },
   "insights": [
     {
       "kind": "orders",
-      "severity": "info",
-      "text": "5 unfulfilled orders worth $277 awaiting fulfillment."
+      "severity": "high",
+      "text": "6 unfulfilled orders worth $335 awaiting fulfillment."
     },
     {
       "kind": "orders",
@@ -1696,7 +1705,7 @@
     {
       "kind": "orders",
       "severity": "info",
-      "text": "Unfulfilled load: Tarlu 5."
+      "text": "Unfulfilled load: Tarlu 6."
     }
   ]
 }
