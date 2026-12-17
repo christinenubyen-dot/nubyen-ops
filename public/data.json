@@ -1,6 +1,39 @@
 {
-  "syncedAt": "2026-12-16T22:52:05.502Z",
+  "syncedAt": "2026-12-17T02:58:33.093Z",
   "orders": [
+    {
+      "id": "NUB-3934",
+      "customer": "Kimberly",
+      "customerId": 25521547411842,
+      "email": "kihugh8@aol.com",
+      "customerOrders": null,
+      "placed": "2026-12-16",
+      "value": 75,
+      "gross": 70,
+      "discounts": 0,
+      "refunds": 0,
+      "net": 75,
+      "status": "Unfulfilled",
+      "items": 1,
+      "lineItems": [
+        {
+          "title": "Nubyén Lip Filá ELITÉ +++ Plumping Adaptogen Elixir (Refillable)",
+          "sku": null,
+          "qty": 1,
+          "revenue": 70,
+          "type": "Other"
+        }
+      ],
+      "region": "Massachusetts",
+      "country": "US",
+      "courier": null,
+      "tracking": null,
+      "delivery": "Awaiting pick",
+      "eta": null,
+      "ship": null,
+      "fc": "Tarlu",
+      "address": "Swampscott, MA"
+    },
     {
       "id": "NUB-3933",
       "customer": "Michelle Barlow",
@@ -1149,7 +1182,7 @@
     {
       "sku": "nubyen-lip-fila-elite-plumping-adaptogen-elixir-refillable",
       "name": "Nubyén Lip Filá ELITÉ +++ Plumping Adaptogen Elixir (Refillable)",
-      "onHand": 999,
+      "onHand": 998,
       "reorderPt": 10,
       "onOrder": 0,
       "lastStocked": null,
@@ -1643,14 +1676,14 @@
     }
   ],
   "analytics": {
-    "totalValue": 1043,
-    "orderCount": 19,
-    "unfulfilledValue": 335,
-    "unfulfilledCount": 6,
+    "totalValue": 1118,
+    "orderCount": 20,
+    "unfulfilledValue": 410,
+    "unfulfilledCount": 7,
     "statusBreakdown": {
       "Unfulfilled": {
-        "count": 6,
-        "value": 335
+        "count": 7,
+        "value": 410
       },
       "Fulfilled": {
         "count": 13,
@@ -1658,6 +1691,7 @@
       }
     },
     "revenueByDay": {
+      "2026-12-16": 75,
       "2026-12-15": 58,
       "2026-12-09": 32,
       "2026-12-02": 247,
@@ -1680,7 +1714,7 @@
     {
       "kind": "orders",
       "severity": "high",
-      "text": "6 unfulfilled orders worth $335 awaiting fulfillment."
+      "text": "7 unfulfilled orders worth $410 awaiting fulfillment."
     },
     {
       "kind": "orders",
@@ -1705,7 +1739,7 @@
     {
       "kind": "orders",
       "severity": "info",
-      "text": "Unfulfilled load: Tarlu 6."
+      "text": "Unfulfilled load: Tarlu 7."
     }
   ]
 }
