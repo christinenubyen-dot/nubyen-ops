@@ -1,6 +1,39 @@
 {
-  "syncedAt": "2026-12-26T19:54:28.239Z",
+  "syncedAt": "2026-12-26T23:21:22.072Z",
   "orders": [
+    {
+      "id": "NUB-3935",
+      "customer": "Hannah  Clark",
+      "customerId": 5699597140027,
+      "email": "esmee9eden@yahoo.co.uk",
+      "customerOrders": null,
+      "placed": "2026-12-26",
+      "value": 42,
+      "gross": 38,
+      "discounts": 0,
+      "refunds": 0,
+      "net": 42,
+      "status": "Unfulfilled",
+      "items": 1,
+      "lineItems": [
+        {
+          "title": "Nubyén Nude Lip Plumping Augmentation Gloss",
+          "sku": "NNUDE1",
+          "qty": 1,
+          "revenue": 38,
+          "type": "Other"
+        }
+      ],
+      "region": "England",
+      "country": "GB",
+      "courier": null,
+      "tracking": null,
+      "delivery": "Awaiting pick",
+      "eta": null,
+      "ship": null,
+      "fc": "Tarlu",
+      "address": "Newcastle Upon Tyne, ENG"
+    },
     {
       "id": "NUB-3934",
       "customer": "Kimberly",
@@ -648,39 +681,6 @@
       "ship": "2026-11-04",
       "fc": "Tarlu",
       "address": "Newcastle Upon Tyne, ENG"
-    },
-    {
-      "id": "NUB-3915",
-      "customer": "Carmen Chamberlain",
-      "customerId": 5559999440,
-      "email": "poloniouk@yahoo.co.uk",
-      "customerOrders": null,
-      "placed": "2026-10-27",
-      "value": 68,
-      "gross": 68,
-      "discounts": 0,
-      "refunds": 0,
-      "net": 68,
-      "status": "Fulfilled",
-      "items": 1,
-      "lineItems": [
-        {
-          "title": "PRE ORDER | Nubyen Lip Fila ADVANCED +++ Lip Plumping Adaptogen Elixir",
-          "sku": "NADVQAQ",
-          "qty": 1,
-          "revenue": 68,
-          "type": "Other"
-        }
-      ],
-      "region": "England",
-      "country": "GB",
-      "courier": null,
-      "tracking": null,
-      "delivery": "Label created",
-      "eta": null,
-      "ship": "2026-11-03",
-      "fc": "Tarlu",
-      "address": "Hull, ENG"
     }
   ],
   "products": [
@@ -1191,7 +1191,7 @@
     {
       "sku": "NNUDE1",
       "name": "Nubyén Nude Lip Plumping Augmentation Gloss",
-      "onHand": 785,
+      "onHand": 784,
       "reorderPt": 10,
       "onOrder": 0,
       "lastStocked": null,
@@ -1676,21 +1676,22 @@
     }
   ],
   "analytics": {
-    "totalValue": 1118,
+    "totalValue": 1092,
     "orderCount": 20,
-    "unfulfilledValue": 410,
-    "unfulfilledCount": 7,
+    "unfulfilledValue": 452,
+    "unfulfilledCount": 8,
     "statusBreakdown": {
       "Unfulfilled": {
-        "count": 7,
-        "value": 410
+        "count": 8,
+        "value": 452
       },
       "Fulfilled": {
-        "count": 13,
-        "value": 708
+        "count": 12,
+        "value": 640
       }
     },
     "revenueByDay": {
+      "2026-12-26": 42,
       "2026-12-16": 75,
       "2026-12-15": 58,
       "2026-12-09": 32,
@@ -1701,8 +1702,7 @@
       "2026-11-25": 173,
       "2026-11-12": 103,
       "2026-11-10": 76,
-      "2026-11-02": 76,
-      "2026-10-27": 68
+      "2026-11-02": 76
     },
     "stockHealth": {
       "out": 2,
@@ -1714,7 +1714,7 @@
     {
       "kind": "orders",
       "severity": "high",
-      "text": "7 unfulfilled orders worth $410 awaiting fulfillment."
+      "text": "8 unfulfilled orders worth $452 awaiting fulfillment."
     },
     {
       "kind": "orders",
@@ -1739,7 +1739,7 @@
     {
       "kind": "orders",
       "severity": "info",
-      "text": "Unfulfilled load: Tarlu 7."
+      "text": "Unfulfilled load: Tarlu 8."
     }
   ]
 }
