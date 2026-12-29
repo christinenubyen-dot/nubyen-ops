@@ -1,6 +1,46 @@
 {
-  "syncedAt": "2026-12-29T11:58:09.134Z",
+  "syncedAt": "2026-12-29T19:44:48.734Z",
   "orders": [
+    {
+      "id": "NUB-3936",
+      "customer": "Miliani Karijoredjo",
+      "customerId": 26153389883778,
+      "email": "miliani_71@hotmail.com",
+      "customerOrders": null,
+      "placed": "2026-12-29",
+      "value": 167,
+      "gross": 167,
+      "discounts": 30,
+      "refunds": 0,
+      "net": 167,
+      "status": "Unfulfilled",
+      "items": 2,
+      "lineItems": [
+        {
+          "title": "Nubyén EXTREME + Plumping Lip Filá Peptide Scrub",
+          "sku": "NLIPD",
+          "qty": 1,
+          "revenue": 70,
+          "type": "Other"
+        },
+        {
+          "title": "Nubyén ADVANCED Peptide Plumping ++ Collagen Lip Kit",
+          "sku": "NKADV",
+          "qty": 1,
+          "revenue": 127,
+          "type": "Other"
+        }
+      ],
+      "region": "Netherlands",
+      "country": "NL",
+      "courier": null,
+      "tracking": null,
+      "delivery": "Awaiting pick",
+      "eta": null,
+      "ship": null,
+      "fc": "Tarlu",
+      "address": "The Hague, NL"
+    },
     {
       "id": "NUB-3935",
       "customer": "Hannah  Clark",
@@ -831,7 +871,7 @@
     {
       "sku": "NKADV",
       "name": "Nubyén ADVANCED Peptide Plumping ++ Collagen Lip Kit",
-      "onHand": 2477,
+      "onHand": 2476,
       "reorderPt": 10,
       "onOrder": 0,
       "lastStocked": null,
@@ -957,7 +997,7 @@
     {
       "sku": "NLIPD",
       "name": "Nubyén EXTREME + Plumping Lip Filá Peptide Scrub",
-      "onHand": 987,
+      "onHand": 986,
       "reorderPt": 10,
       "onOrder": 0,
       "lastStocked": null,
@@ -1676,14 +1716,14 @@
     }
   ],
   "analytics": {
-    "totalValue": 1092,
-    "orderCount": 20,
-    "unfulfilledValue": 452,
-    "unfulfilledCount": 8,
+    "totalValue": 1259,
+    "orderCount": 21,
+    "unfulfilledValue": 619,
+    "unfulfilledCount": 9,
     "statusBreakdown": {
       "Unfulfilled": {
-        "count": 8,
-        "value": 452
+        "count": 9,
+        "value": 619
       },
       "Fulfilled": {
         "count": 12,
@@ -1691,6 +1731,7 @@
       }
     },
     "revenueByDay": {
+      "2026-12-29": 167,
       "2026-12-26": 42,
       "2026-12-16": 75,
       "2026-12-15": 58,
@@ -1714,7 +1755,7 @@
     {
       "kind": "orders",
       "severity": "high",
-      "text": "8 unfulfilled orders worth $452 awaiting fulfillment."
+      "text": "9 unfulfilled orders worth $619 awaiting fulfillment."
     },
     {
       "kind": "orders",
@@ -1739,7 +1780,7 @@
     {
       "kind": "orders",
       "severity": "info",
-      "text": "Unfulfilled load: Tarlu 8."
+      "text": "Unfulfilled load: Tarlu 9."
     }
   ]
 }
