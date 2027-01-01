@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-31T19:27:43.241Z",
+  "syncedAt": "2027-01-01T01:09:25.763Z",
   "orders": [
     {
       "id": "NUB-3936",
@@ -688,39 +688,6 @@
       "ship": "2026-11-12",
       "fc": "Tarlu",
       "address": "Redcar, ENG"
-    },
-    {
-      "id": "NUB-3916",
-      "customer": "Hannah  Clark",
-      "customerId": 5699597140027,
-      "email": "esmee9eden@yahoo.co.uk",
-      "customerOrders": null,
-      "placed": "2026-11-02",
-      "value": 76,
-      "gross": 76,
-      "discounts": 0,
-      "refunds": 0,
-      "net": 76,
-      "status": "Fulfilled",
-      "items": 2,
-      "lineItems": [
-        {
-          "title": "Nubyen Lash + Brow Growth Enhancement Serum (Lash Prósperity)",
-          "sku": "NPRO3",
-          "qty": 2,
-          "revenue": 76,
-          "type": "Other"
-        }
-      ],
-      "region": "England",
-      "country": "GB",
-      "courier": null,
-      "tracking": null,
-      "delivery": "Label created",
-      "eta": null,
-      "ship": "2026-11-04",
-      "fc": "Tarlu",
-      "address": "Newcastle Upon Tyne, ENG"
     }
   ],
   "products": [
@@ -1716,8 +1683,8 @@
     }
   ],
   "analytics": {
-    "totalValue": 1259,
-    "orderCount": 21,
+    "totalValue": 1183,
+    "orderCount": 20,
     "unfulfilledValue": 619,
     "unfulfilledCount": 9,
     "statusBreakdown": {
@@ -1726,8 +1693,8 @@
         "value": 619
       },
       "Fulfilled": {
-        "count": 12,
-        "value": 640
+        "count": 11,
+        "value": 564
       }
     },
     "revenueByDay": {
@@ -1742,8 +1709,7 @@
       "2026-11-26": 44,
       "2026-11-25": 173,
       "2026-11-12": 103,
-      "2026-11-10": 76,
-      "2026-11-02": 76
+      "2026-11-10": 76
     },
     "stockHealth": {
       "out": 2,
